@@ -1,6 +1,5 @@
 import { SendHorizontal, SquareChevronRight, BadgeCheck } from "lucide-react";
 
-
 export default function Hero() {
   return (
     <section className="section-fade flex w-full flex-col gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
@@ -30,10 +29,10 @@ export default function Hero() {
 
         {/* Description */}
         <p className="w-full max-w-xl text-xs leading-relaxed text-on-surface-variant sm:text-base lg:text-base">
-          Hi, I'm Soumyadip, an MCA student with a strong foundation in
-          Python, Java, MERN stack and REST API development. I build
-          full-stack solutions, sharpen my DSA skills, and I'm looking to
-          join a high-impact engineering team as a fresher developer.
+          Hi, I'm Soumyadip, an MCA student with a strong foundation in Python,
+          Java, MERN stack and REST API development. I build full-stack
+          solutions, sharpen my DSA skills, and I'm looking to join a
+          high-impact engineering team as a fresher developer.
         </p>
 
         {/* CTA + Email */}
@@ -44,7 +43,7 @@ export default function Hero() {
               className="flex w-full items-center justify-center gap-2 rounded bg-on-surface px-5 py-3 text-sm font-medium text-surface-container-lowest transition-colors hover:bg-primary-container sm:w-auto sm:px-6"
             >
               Explore Projects
-              <SquareChevronRight size={18} width={20}/>
+              <SquareChevronRight size={18} width={20} />
             </a>
 
             <a
@@ -52,7 +51,7 @@ export default function Hero() {
               className="flex w-full items-center justify-center gap-2 rounded border border-outline-variant/40 px-5 py-3 text-sm text-on-surface-variant transition-colors hover:border-secondary hover:text-on-surface sm:w-auto sm:px-6"
             >
               Get In Touch
-              <SendHorizontal size={14}/>
+              <SendHorizontal size={14} />
             </a>
           </div>
 
@@ -101,7 +100,13 @@ function DeveloperTerminal() {
         {/* Avatar */}
         <div className="relative shrink-0">
           <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-surface-container-high text-2xl font-bold text-primary ring-2 ring-primary/40 xs:h-20 xs:w-20 xs:text-3xl sm:h-28 sm:w-28 sm:text-4xl">
-            SD
+            {/* <div className="w-full h-64 overflow-hidden rounded-lg"> */}
+              <img
+                src="/avatar/formal_smile.jpeg"
+                alt="Avatar image"
+                className="rounded-2xl w-full h-full object-cover object-center"
+              />
+            
           </div>
 
           <span className="absolute -bottom-1 -right-1 h-3.5 w-3.5 rounded-full border-2 border-surface-container-low bg-emerald-400 sm:h-4 sm:w-4" />
@@ -112,7 +117,7 @@ function DeveloperTerminal() {
           <div className="mb-1 flex min-w-0 items-center gap-1.5 text-base font-semibold sm:gap-2 sm:text-xl">
             <span className="truncate">Soumyadip Dan</span>
 
-            <BadgeCheck size={18} className="shrink-0 text-primary"/>
+            <BadgeCheck size={18} className="shrink-0 text-primary" />
           </div>
 
           <div className="mb-2 inline-block max-w-full rounded-full border border-emerald-800/40 bg-emerald-950/40 px-2 py-0.5 font-mono text-[10px] leading-relaxed text-emerald-400 xs:px-2.5 xs:text-xs">
@@ -156,10 +161,7 @@ function DeveloperTerminal() {
 
             <p className="pl-4">
               <span className="text-outline">name:</span>{" "}
-              <span className="text-primary-container">
-                'Soumyadip Dan'
-              </span>
-              ;
+              <span className="text-primary-container">'Soumyadip Dan'</span>;
             </p>
 
             <p className="pl-4">
